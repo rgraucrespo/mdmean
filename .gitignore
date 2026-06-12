@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated analysis outputs
+summary.txt
+
+# Generated synthetic test series
+series_known_tau.dat
